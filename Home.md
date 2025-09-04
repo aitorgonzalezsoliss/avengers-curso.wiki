@@ -1,1 +1,1 @@
-Welcome to the avengers-curso wiki!
+Mas informacion [aqui](Contact)
